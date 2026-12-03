@@ -1,0 +1,78 @@
+HTML:
+A language used to create static, non-responsive web-pages.
+CSS:
+Used to place the HTML elements in a webpage by using different kinds of properties like flex and Grid.
+Java Script:
+A language is used to craete dynamic and responsive web-pages.
+1. How to save the JS files?
+To save JS files we are use the .js extension.
+Ex. yamini.js
+    harshini.js
+
+2. Where we can write the js code?
+We can write js code in VS code editor or Nodejs.
+If you want to run any js program must install nodejs into your system.
+To check the output of js program we use either Browser or console or nodejs.
+
+3. How js is embedded in HTML?
+We can write js code in 2 ways:
+1. js code inside the HTML program by using <script></script> Tag.
+2. Create a js file externally and import that into HTML file by using <script src=external.js></script>
+
+4. How to Read and Print data in Java Script?
+Document.write()
+Document.writeln()
+Above functions are used to print the content.
+input function: prompt();... is used to read the content.
+----------------------------------------------------------------------------------------------------------------
+Variable: Named memory location.
+datatype: used to identify the type of data.
+-------------------------------------------------------------------------------------------------------------------
+What is the difference between var, let and const (Important)
+above 3 are the keywords used to allocate memory to the variables.
+older is js version are used var and const
+latest is js version are used let and const
+-------------------------------------------------------------------------------------------------------------------
+why we are using const:
+const pi=3.14;
+pi=pi+1; // it is not accepted.
+clg(pi);
+-------------------------------------------------------------------------------------------------------------------
+var x=10;      ( use 'var' for each variable)
+var x=29;....................Accepted
+document.write(a);
+---------------------------------------------------------------------------
+let x=10;
+       x=20;              (only use one 'let' for any no.of variables)
+document.write(a);
+
+Example:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Difference betwwen var let and const:</h1>
+    <script>
+        var x=5;
+       var x=20;
+        document.write(x, "<br>");
+
+         let y=10;
+             y=30;
+        document.write(y, "<br>");
+
+         const z=5;
+        document.write(z, "<br>");
+    </script>
+</body>
+</html>
+------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
